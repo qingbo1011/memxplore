@@ -13,7 +13,7 @@ Tier 1 means the MemXplore binary runs release-level behavioral checks on that p
 
 ## Runtime requirements
 
-- Go is not required when using a release binary. Building from source requires Go 1.26.x.
+- Go is not required when using a release binary. Building from source requires Go 1.26 or newer.
 - SQLite is embedded through `modernc.org/sqlite`; no system SQLite or C toolchain is required.
 - The generator-free lexical baseline requires no model server.
 - Semantic/hybrid recall and assisted formation require an explicitly configured compatible provider. The v0.1.0 release E2E uses the exact local Ollama models and digests in [provider configuration](providers.md).

@@ -40,7 +40,7 @@ The single `memxplore serve` daemon owns SQLite, durable jobs, provider calls, a
 
 ## Quickstart
 
-Go 1.26.x is required. Start the generator-free lexical baseline:
+Go 1.26 or newer is required. Start the generator-free lexical baseline:
 
 ```sh
 go test ./...

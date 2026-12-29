@@ -40,7 +40,7 @@ CLI / REST / MCP / Go SDK / AgentEvent adapters
 
 ## 快速开始
 
-需要 Go 1.26.x。先启动 generator-free、lexical baseline：
+需要 Go 1.26 或更新版本。先启动 generator-free、lexical baseline：
 
 ```sh
 go test ./...

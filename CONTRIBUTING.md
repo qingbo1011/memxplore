@@ -22,5 +22,8 @@ Do not commit model weights, large datasets, secrets, third-party run directorie
 
 - Use Conventional Commits, for example `feat(storage): add atomic observation enqueue`.
 - Keep each verified logical increment in its own commit.
+- Merge every change into `main` through a pull request, including maintainers' own changes. Do not push directly to `main`.
+- Keep each pull request to one purpose, and describe what changed and why.
 - Do not rewrite pushed `main` history or force-push it.
 - Run the relevant unit, integration, contract, security, or benchmark checks before pushing.
+- Merge only after CI passes.

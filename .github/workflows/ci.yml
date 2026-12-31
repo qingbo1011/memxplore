@@ -43,7 +43,7 @@ jobs:
           go run ./cmd/memxplore eval verify \
             --run "$RUNNER_TEMP/memxplore-runs/ci-internal-lifecycle"
       - name: Upload deterministic benchmark
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: deterministic-benchmark-${{ github.sha }}
           path: ${{ runner.temp }}/memxplore-runs/ci-internal-lifecycle
